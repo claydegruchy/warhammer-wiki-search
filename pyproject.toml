@@ -1,0 +1,11 @@
+[project]
+name = "warhammer-wiki-search"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "lxml>=6.0.2",
+    "pocketsearch>=0.41.0",
+    "uvloop>=0.22.1",
+]

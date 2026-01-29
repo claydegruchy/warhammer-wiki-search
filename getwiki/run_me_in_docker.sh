@@ -1,0 +1,1 @@
+wikiteam3dumpgenerator --api https://warhammerfantasy.fandom.com/api.php --xmlapiexport --xml --path /app/wikidumps/dump1
